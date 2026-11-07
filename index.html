@@ -134,6 +134,9 @@ body{background:#f3f1ee url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2
 .info .l2{font-size:calc(17.5*var(--u))}
 .info .mapa{font-size:calc(14*var(--u))}
 }
+.aviso{background:#fff6dc;border:2px solid var(--gold);border-radius:12px;padding:10px 14px;margin:2px 0 16px;font-size:18px;line-height:1.35;color:#5d4710}
+.info small.indiv{font-weight:500;font-style:italic;letter-spacing:.02em;text-transform:none;color:#a58a4e}
+@media (min-width:900px) and (min-height:500px){.info small.indiv{font-size:calc(13.5*var(--u))}.info{gap:calc(6*var(--u))}}
 @media (prefers-reduced-motion:reduce){*{transition-duration:.01s!important;transition-delay:0s!important}}
 </style>
 </head>
@@ -156,7 +159,7 @@ body{background:#f3f1ee url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2
     <p id="idmsg" role="status"></p>
   </div>
   <div class="extras">
-    <div class="info"><i class="sealm"></i><span class="t">Nosso grande dia</span><a class="loc" href="https://www.google.com/maps/place/Sollar+Macembu/data=!4m2!3m1!1s0x0:0xccace519e51ddee4?sa=X&amp;ved=1t:2428&amp;ictx=111" target="_blank" rel="noopener" aria-label="Abrir Sollar Macembu no Google Maps"><span class="l">Local: Sollar Macembu</span><span class="l2">Estrada Macembu, 93 - Taquara</span><span class="mapa">📍 Ver no Google Maps</span></a><small>Confirme sua presença até 15/12/2026</small></div>
+    <div class="info"><i class="sealm"></i><span class="t">Nosso grande dia</span><a class="loc" href="https://www.google.com/maps/place/Sollar+Macembu/data=!4m2!3m1!1s0x0:0xccace519e51ddee4?sa=X&amp;ved=1t:2428&amp;ictx=111" target="_blank" rel="noopener" aria-label="Abrir Sollar Macembu no Google Maps"><span class="l">Local: Sollar Macembu</span><span class="l2">Estrada Macembu, 93 - Taquara</span><span class="mapa">📍 Ver no Google Maps</span></a><small>Confirme sua presença até 15/12/2026</small><small class="indiv">Convite individual e intransferível</small></div>
     <div class="tag"><span>“Estranho seria se eu não me apaixonasse por você”</span></div>
   </div>
   <p class="script hint">Clique no selo para abrir</p>
@@ -168,6 +171,7 @@ body{background:#f3f1ee url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2
   <div id="rsvpForm">
     <p style="margin-bottom:2px">Convite para</p>
     <p class="who" id="who"></p>
+    <p class="aviso">⚠️ <b>Convite individual e intransferível.</b><br>Ele é válido somente para a pessoa indicada acima.</p>
     <p>Você poderá estar com a gente no nosso casamento?</p>
     <div class="opts">
       <label><input type="radio" name="r" value="sim" checked="">Sim, estarei lá</label>
